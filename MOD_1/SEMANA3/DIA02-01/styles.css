@@ -91,7 +91,7 @@ h1 {
   padding-bottom: 12rem; /* 12 * 14px = 168px */
 }
 
-.hero__image {}
+
 
 .hero__title {
   /* border: 1px solid yellow; */
@@ -168,10 +168,7 @@ h1 {
   }
 }
 
-.productive__text {
-  /* font-size: 14px;
-  font-family: "Open Sans", sans-serif; */
-}
+
 
 .productive__link {
   color: hsl(176, 68%, 64%);
