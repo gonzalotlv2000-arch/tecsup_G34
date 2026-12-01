@@ -1,0 +1,13 @@
+* {
+  /* Reseteador de estilos */
+  box-sizing: border-box;
+  /*border: 1px solid;*/
+  margin: 50;
+}
+.cabecera__wrapper{
+    display: flex;
+    justify-content: space-between;
+}
+a{
+    text-decoration: none;
+}
