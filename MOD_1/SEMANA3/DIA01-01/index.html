@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS: MODELO DE CAJA</title>
+    <style>
+        .box{
+            background-color: red;
+            height: 50px;
+            width: 200px;
+            border: 5px solid green;
+            padding: 10px;
+            margin: 16px;
+            box-sizing: content-box;
+            box-sizing: border-box;
+        }
+
+        .bloque{
+            background-color: aqua;
+            display: block;
+        }
+
+        .enlinea{
+            background-color: aquamarine;
+            display: inline;
+        }
+
+        .enlinea-bloque{
+            background-color: blueviolet;
+            display: inline-block;
+        }
+
+
+    </style>
+    
+</head>
+<body>
+    <div class="box">Esto es una caja</div>
+
+    <div class="bloque">BLOQUE</div>
+    <div class="enlinea">ENLINEA</div>
+    <div class="enlinea">ENLINEA</div>
+    <div class="enlinea">ENLINEA</div>
+    <div class="enlinea-bloque">ENLINEAS Y BLOQUE</div>
+    <div class="enlinea-bloque">ENLINEAS Y BLOQUE</div>
+    <div class="enlinea-bloque">ENLINEAS Y BLOQUE</div>
+    <div class="enlinea-bloque">ENLINEAS Y BLOQUE</div>
+
+
+
+</body>
+</html>
