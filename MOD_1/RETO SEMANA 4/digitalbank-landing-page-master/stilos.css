@@ -1,13 +1,37 @@
 * {
-  /* Reseteador de estilos */
   box-sizing: border-box;
-  /*border: 1px solid;*/
-  margin: 50;
+  border: 1px solid;
+  margin: 0;
 }
 .cabecera__wrapper{
     display: flex;
     justify-content: space-between;
+    padding: 10px;
+    background-color:  hsl(0, 100%, 100%);
 }
 a{
     text-decoration: none;
+    color: hsl(233, 8%, 62%);
+}
+.cabecera__boton{
+   background-color: aquamarine;
+   border-radius: 25px;
+   border: 0px;
+   text-align: center;
+}
+.body__main{
+    display: flex;
+    flex-direction: column;
+}
+.body__main__1{
+     background-color: hsl(220, 16%, 96%);
+     border: 2px solid blue;
+}
+.body__main__2{
+     background-color: hsl(233, 8%, 62%);
+     border: 2px solid red;
+}
+.body__main__3{
+     background-color: hsl(0, 0%, 98%);
+     border: 2px solid skyblue;
 }
