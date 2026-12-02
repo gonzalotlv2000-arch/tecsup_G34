@@ -51,6 +51,24 @@ a{
    text-align: center;
 }
 
+.img__desktop {
+  display: none;
+}
+
+.img__mobile {
+  display: block;
+}
+
+@media (min-width: 992px) {
+  .img__desktop {
+    display: block;
+  }
+
+  .img__mobile {
+    display: none;
+  }
+}
+
 
 
 .body__main{
