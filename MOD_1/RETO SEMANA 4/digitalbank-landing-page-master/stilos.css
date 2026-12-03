@@ -21,9 +21,8 @@ header{
 }
 
 .wrapper {
-  width: min(100%, 1440px);
+  width: min(100%, 2240px);
   margin: 0 auto;
-  padding: 10px;
 }
 
 a{ 
