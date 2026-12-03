@@ -281,3 +281,84 @@ while (j < 10) {
 // - En cualquier otro caso, debe mostrar el mismo número.
 
 // 10. Funciones
+console.log('FUNCIONES ------------')
+// Una función es un bloque de código reutilizable que hace una tarea.
+
+// ENTRADA -> [LÓGICA] -> SALIDA CON EL RESULTADO
+
+function saludar() {
+  // LÓGICA DE LA FUNCIÓN
+  console.log('¡Hola a las funciones!')
+}
+
+console.log('hola')
+
+saludar() // Ejecutar la función
+saludar() // Ejecutar la función
+saludar() // Ejecutar la función
+
+// Funciones con parámetros
+
+function saludarConNombre(nombre) {
+  console.log('Hola ' + nombre)
+}
+
+saludarConNombre('Victor')
+saludarConNombre()
+
+// Funciones que retornan valores
+
+function sumar(a, b) {
+  // return a + b // Devuelve solo el resulta de lo que se opere
+  const suma = a + b
+
+  return suma
+}
+
+console.log(sumar(2, 3)) // 5
+
+function esPar(numero) {
+  return numero % 2 === 0
+}
+
+console.log(esPar(4)) // true
+console.log(esPar(7)) // false
+
+// TODO: Ejercicios
+
+// 1. Crear una función que reciba un número y devuelva el doble de ese número por consola
+// 2. Crear una función que reciba dos números y devuelva el mayor por consola
+// 3. Reutilizar el ejercicio de fizzBuzz usando funciones de tal forma que puedan llamarlo de la siguiente manera. Ej. fizzBuzz(15) -> fizzbuzz
+
+
+function dobleNumero(x){
+    const doble=2*x
+    return doble
+}
+console.log(dobleNumero(15))
+
+function mayorNumero(x , y){
+    if (x>y) {
+    return x
+    } else {
+    return y
+    }
+    
+}
+console.log(mayorNumero( 5, 1))
+
+function fizzBuzz(numero) {
+  if (numero % 3 === 0 && numero % 5 === 0) {
+    return "fizzbuzz";
+  } else if (numero % 3 === 0) {
+    return "fizz";
+  } else if (numero % 5 === 0) {
+    return "buzz";
+  } else {
+    return numero;
+  }
+}
+
+console.log(fizzBuzz(15));
+
+console.log("Hola".length)
