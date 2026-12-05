@@ -37,11 +37,13 @@ a{
 
 button{
    background-color: aquamarine;
-   border-radius: 25px;
+   border-radius: 150px;
    border: 0px;
    text-align: center;
-   height: 3.5rem;
-   width: 10rem;
+   color: white;
+   font-size: 1.5rem;
+   height: 4rem;
+   width: 15rem;
 }
 
 .header__boton{
@@ -83,6 +85,19 @@ button{
     display: none;
   }
 }
+h1{
+  font-size: 5rem;
+}
+h2{
+  font-size: 4rem;
+}
+h3{
+  font-size: 3rem;
+}
+p{
+  font-size: 1.7rem;
+}
+
 
 .body__main{
     display: flex;
@@ -91,7 +106,7 @@ button{
 
 .body__main__1{
      background-color: hsl(220, 16%, 96%);
-     border: 2px solid blue;
+    /* border: 2px solid blue;*/
      display: flex;
      flex-direction: column;
      text-align: center;  
@@ -106,18 +121,12 @@ button{
   }
 }
 
-.body__main__1 h1{
-  font-size: 5rem;
-  padding: 2rem;
-}
 .body__main__1 p{
-  font-size: 1.5rem;
   padding: 2rem;
 }
-
-
-
-
+.body__main__1__text{
+  padding: 2rem;
+}
 
 
 
@@ -127,15 +136,32 @@ button{
      display: flex;
      flex-direction: column;
 }
+.body__main__2__1{
+    display: flex;
+    /*justify-content: space-between;*/
+    flex-direction: column; 
+    text-align: center;
+    padding: 2rem 6rem 2rem 6rem;
+    /*border: 1px solid;*/
+}
+
+
 .body__main__2__2{
     display: flex;
     /*justify-content: space-between;*/
-    flex-direction: row; /*column*/
-    border: 1px solid;
+    flex-direction: column; 
+    align-items: center;
+    text-align: center;
+    /*border: 1px solid;*/
 }
+
+
+
+
+
 .body__main__3{
      background-color: hsl(0, 0%, 98%);
-     border: 2px solid skyblue;
+     /*border: 2px solid skyblue;*/
 }
 .body__main__3__2{
     display: flex;
@@ -159,7 +185,7 @@ footer{
   }
 }
 .footer__general{
-    border: 1px solid red;
+    /*border: 1px solid red;*/
     display: flex;
     justify-content: space-between;
     align-items: center;
