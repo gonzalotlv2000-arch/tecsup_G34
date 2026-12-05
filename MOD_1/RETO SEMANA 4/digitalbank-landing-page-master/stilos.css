@@ -17,11 +17,12 @@ header{
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding: 1rem 1rem;
     background-color: hsl(0, 100%, 100%);
 }
 
 .wrapper {
-  width: min(100%, 2240px);
+  width: min(100%, 1440px);
   margin: 0 auto;
 }
 
@@ -34,6 +35,19 @@ a{
     display: none;
 }
 
+button{
+   background-color: aquamarine;
+   border-radius: 25px;
+   border: 0px;
+   text-align: center;
+   height: 3.5rem;
+   width: 10rem;
+}
+
+.header__boton{
+    display: none;
+}
+
 @media (min-width: 992px) {
   .header__links {
     display: flex;
@@ -41,14 +55,16 @@ a{
     align-items: center;
     gap: 0.5rem;
   }
+  .header__boton{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .header__hamburguesa{
+    display: none;
+  }
 }
 
-.header__boton{
-   background-color: aquamarine;
-   border-radius: 25px;
-   border: 0px;
-   text-align: center;
-}
 
 .img__desktop {
   display: none;
@@ -68,18 +84,43 @@ a{
   }
 }
 
-
-
 .body__main{
     display: flex;
     flex-direction: column;
 }
+
 .body__main__1{
      background-color: hsl(220, 16%, 96%);
      border: 2px solid blue;
      display: flex;
-    flex-direction: row;
+     flex-direction: column;
+     text-align: center;  
 }
+@media (min-width: 992px) {
+  .body__main__1 {
+    flex-direction:row-reverse;
+    display: flex;
+    text-align:start;
+    align-items: center;
+
+  }
+}
+
+.body__main__1 h1{
+  font-size: 5rem;
+  padding: 2rem;
+}
+.body__main__1 p{
+  font-size: 1.5rem;
+  padding: 2rem;
+}
+
+
+
+
+
+
+
 .body__main__2{
      background-color: hsl(240, 5%, 96%);
      border: 2px solid red;

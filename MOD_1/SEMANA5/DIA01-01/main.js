@@ -361,4 +361,37 @@ function fizzBuzz(numero) {
 
 console.log(fizzBuzz(15));
 
+
 console.log("Hola".length)
+
+let miNombre="Victor"
+
+console.log(miNombre)
+console.log(miNombre[0])
+console.log(miNombre[1])
+console.log(miNombre[2])
+
+console.log(miNombre.toLowerCase())
+console.log(miNombre.toUpperCase())
+console.log(miNombre.includes('to'))
+console.log(miNombre.includes('hola'))
+
+// TODO: EJERCICIOS
+// 1. Dado un string, crear una función llamada evaluarTexto que devuelva: "Largo" si tiene más de 10 caracteres y "Corto" si tiene 10 o menos.
+// 2. Dado un string, crear una función llamada invertirTexto que devuelve el texto invertido. Ej. hola -> aloh
+
+function evaluarTexto(cadena){
+  if(cadena.length>10){
+    return "largo"
+  }
+  else{
+    return "corto"
+  }
+}
+console.log(evaluarTexto("yair sinche carrasco"))
+
+function invertirTexto(texto){
+ return texto.split("").reverse().join("")
+}
+
+console.log(invertirTexto("hola"))
