@@ -267,7 +267,6 @@ p {
     text-align: left;
     align-items: center;
     gap: 1rem;
-    border: 1px solid red;
     flex-direction: row-reverse;
     min-height: 650px;
     padding-left: max(2rem, calc((100% - 1200px) / 2));
@@ -275,13 +274,11 @@ p {
 
   .body__main__1__text {
     width: 40%;
-    border: 1px solid green;
   }
 
   .body__main__1__imagen {
     width: 70%;
     overflow: visible;
-    border: 1px solid green;
   }
 
   .body__main__1__imagen .img__mobile {
@@ -291,11 +288,9 @@ p {
   .body__main__1__imagen .img__desktop {
     display: block;
     position: relative;
-    /*z-index: 0;*/
     width: 150%;
     max-width: none;
     top: -400px;
-    border: 1px solid black;
   }
 
   .mockups {
