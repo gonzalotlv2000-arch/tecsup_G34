@@ -180,6 +180,18 @@ console.log(cadena === "Jose") // true
 const nota1 = "14";
 const nota2 = "17";
 
+// Operadores lógicos (AND, OR, NEGACIÓN)
+
+console.log(true && false) // false
+console.log(true && true) // true
+
+console.log(true || false) // true
+console.log(false || true) // true
+console.log(false || false) // false
+
+console.log(!true) // false
+console.log(!false) // true
+
 // 1. Muestra el promedio correcto (debe dar 15.5).
 // 2. Muestra si nota1 es igual al número 14 usando ===.
 console.log((nota1 + nota2) / 2); // Este cálculo está mal: arréglalo
@@ -327,71 +339,84 @@ console.log(esPar(7)) // false
 // TODO: Ejercicios
 
 // 1. Crear una función que reciba un número y devuelva el doble de ese número por consola
+
+function doble(numero) {
+  return numero * 2
+}
+
+console.log(doble(8))
+console.log(doble(389))
+
 // 2. Crear una función que reciba dos números y devuelva el mayor por consola
-// 3. Reutilizar el ejercicio de fizzBuzz usando funciones de tal forma que puedan llamarlo de la siguiente manera. Ej. fizzBuzz(15) -> fizzbuzz
 
-
-function dobleNumero(x){
-    const doble=2*x
-    return doble
-}
-console.log(dobleNumero(15))
-
-function mayorNumero(x , y){
-    if (x>y) {
-    return x
-    } else {
-    return y
-    }
-    
-}
-console.log(mayorNumero( 5, 1))
-
-function fizzBuzz(numero) {
-  if (numero % 3 === 0 && numero % 5 === 0) {
-    return "fizzbuzz";
-  } else if (numero % 3 === 0) {
-    return "fizz";
-  } else if (numero % 5 === 0) {
-    return "buzz";
+function encontrarElMayor(numero1, numero2) {
+  if (numero1 > numero2) {
+    return numero1
+  } else if (numero2 > numero1) {
+    return numero2
   } else {
-    return numero;
+    return "Los números son iguales"
   }
 }
 
-console.log(fizzBuzz(15));
+console.log(encontrarElMayor(10, 20)) // 20
+console.log(encontrarElMayor(78, 8))  // 78
+console.log(encontrarElMayor(66, 66)) // Los números son iguales
 
+// 3. Reutilizar el ejercicio de fizzBuzz usando funciones de tal forma que puedan llamarlo de la siguiente manera. Ej. fizzBuzz(15) -> fizzbuzz
 
-console.log("Hola".length)
+// Métodos de cadenas de texto
 
-let miNombre="Victor"
+// Propiedad .length
+
+console.log("Hola".length) // 4
+
+// Acceder a caracteres, cada letra tiene una posición (empieza con 0)
+
+let miNombre = 'Victor'
 
 console.log(miNombre)
 console.log(miNombre[0])
 console.log(miNombre[1])
 console.log(miNombre[2])
 
+// Métodos importantes de las cadenas de texto
+
 console.log(miNombre.toLowerCase())
 console.log(miNombre.toUpperCase())
-console.log(miNombre.includes('to'))
-console.log(miNombre.includes('hola'))
+console.log(miNombre.includes('to')) // true
+console.log(miNombre.includes('hola')) // false
 
 // TODO: EJERCICIOS
+
 // 1. Dado un string, crear una función llamada evaluarTexto que devuelva: "Largo" si tiene más de 10 caracteres y "Corto" si tiene 10 o menos.
+
+function evaluarTexto(texto) {
+  if (texto.length > 10) {
+    return "Largo"
+  } else {
+    return "Corto"
+  }
+}
+
+console.log(evaluarTexto("Hola mundo")) // Corto
+console.log(evaluarTexto("Jvascript me gusta mucho")) // Largo
+
 // 2. Dado un string, crear una función llamada invertirTexto que devuelve el texto invertido. Ej. hola -> aloh
 
-function evaluarTexto(cadena){
-  if(cadena.length>10){
-    return "largo"
-  }
-  else{
-    return "corto"
-  }
-}
-console.log(evaluarTexto("yair sinche carrasco"))
-
-function invertirTexto(texto){
- return texto.split("").reverse().join("")
+function invertirTextoV1(texto) {
+  return texto.split("").reverse().join("")
 }
 
-console.log(invertirTexto("hola"))
+function invertirTextoV2(texto) {
+  let textoInvertido = ""
+
+  for (let i = texto.length - 1; i >= 0; i--) {
+    textoInvertido = textoInvertido + texto[i]
+  }
+
+  return textoInvertido
+}
+
+console.log(invertirTextoV2('hola')) // aloh
+console.log(invertirTextoV2('rodrigo')) // ogirdor
